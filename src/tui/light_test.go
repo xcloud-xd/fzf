@@ -157,6 +157,7 @@ func TestLightRenderer(t *testing.T) {
 	assertEscSequence("\x1b", "esc")
 	assertCharSequence("\t", "tab")
 	assertEscSequence("\x1b[Z", "shift-tab")
+	assertEscSequence("\x1b[32;2u", "shift-space")
 
 	assertCharSequence("\x7f", "backspace")
 	assertEscSequence("\x1b\x7f", "alt-backspace")

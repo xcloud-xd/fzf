@@ -1113,6 +1113,8 @@ func parseKeyChords(str string, message string) (map[tui.Event]string, []tui.Eve
 			add(tui.Tab)
 		case "btab", "shift-tab":
 			add(tui.ShiftTab)
+		case "shift-space":
+			add(tui.ShiftSpace)
 		case "esc":
 			add(tui.Esc)
 		case "delete", "del":

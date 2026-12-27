@@ -93,6 +93,7 @@ const (
 	CtrlSlash
 
 	ShiftTab
+	ShiftSpace
 	Backspace
 
 	Delete

@@ -18,6 +18,7 @@ CHANGELOG
     fzf --color hl:black,hl-bg:yellow,hl+:black,hl-bg+:bright-yellow
     ```
     - On highlighted characters, they replace the line background, including `alt-bg` and ANSI background colors.
+- Added `shift-space` as a recognized key name for the Kitty keyboard protocol (`CSI 32;2u`) (#4916)
 - [bash] Disabled history deletion on Bash 3, where `SHIFT-DELETE` could remove the wrong command from the history file
 - [bash] Fixed `SHIFT-DELETE` deleting the wrong history entry when a multiline command contained a tab-indented line
 - Fixed rapid key presses sometimes dropping `reload`, `reload-sync`, `change-with-nth`, `change-nth`, or `change-header-lines` before the next search
